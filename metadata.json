@@ -1,0 +1,5 @@
+{
+  "name": " Gemini Calorie Tracker",
+  "description": "A simple and beautiful calorie tracker application that calculates your BMI and daily maintenance calories, then uses Gemini to generate a personalized one-day meal and fitness plan based on your goals.",
+  "requestFramePermissions": []
+}
